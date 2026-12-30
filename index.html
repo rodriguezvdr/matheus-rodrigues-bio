@@ -21,7 +21,9 @@
   .cards{padding:14px 20px 0;display:flex;flex-direction:column;gap:16px}
   .card{display:flex;gap:16px;align-items:center;background:rgba(255,255,255,.055);border:1px solid rgba(147,197,253,.16);border-radius:20px;padding:20px;text-decoration:none;color:inherit;transition:transform .15s ease,background .15s ease}
   .card:active{transform:scale(.985);background:rgba(255,255,255,.09)}
-  .icon{flex:0 0 58px;height:58px;border-radius:16px;background:linear-gradient(145deg,#1d4ed8,#0ea5e9);display:flex;align-items:center;justify-content:center;font-size:27px}
+  .icon{flex:0 0 58px;height:58px;border-radius:16px;display:flex;align-items:center;justify-content:center;box-shadow:inset 0 1px 0 rgba(255,255,255,.35)}
+  .icon svg{width:30px;height:30px;stroke:#fff;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .ia{background:linear-gradient(145deg,#1d4ed8,#0ea5e9)} .ib{background:linear-gradient(145deg,#0369a1,#22d3ee)} .ic{background:linear-gradient(145deg,#1e40af,#3b82f6)}
   .card h2{font-size:19px;font-weight:650;margin-bottom:5px}
   .card p{font-size:14px;line-height:1.5;color:#b9cee4}
   .btn{display:inline-block;margin-top:12px;padding:8px 20px;border-radius:999px;background:rgba(147,197,253,.16);border:1px solid rgba(147,197,253,.35);font-size:11.5px;font-weight:700;letter-spacing:1.4px;color:#dbeafe}
@@ -47,7 +49,7 @@
 
   <section class="cards">
     <a class="card" href="#">
-      <div class="icon">💳</div>
+      <div class="icon ia"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M15 9.5c-.6-1-1.7-1.5-3-1.5-1.7 0-3 .9-3 2.2 0 3 6 1.6 6 4.1 0 1.3-1.3 2.2-3 2.2-1.3 0-2.4-.5-3-1.5"/></svg></div>
       <div>
         <h2>Empréstimo para Negativado</h2>
         <p>Libera até <strong>R$ 300,00</strong> mesmo com o nome negativado. Análise rápida e sem burocracia.</p>
@@ -56,7 +58,7 @@
     </a>
 
     <a class="card" href="#">
-      <div class="icon">🏦</div>
+      <div class="icon ib"><svg viewBox="0 0 24 24"><path d="M19 7V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-9a2 2 0 0 0-2-2H5"/><path d="M16 13h.01"/></svg></div>
       <div>
         <h2>Antecipação Saque FGTS</h2>
         <p>Antecipe seu saque-aniversário e receba usando o saldo do seu FGTS. É preciso estar com o saque-aniversário ativo.</p>
@@ -65,7 +67,7 @@
     </a>
 
     <a class="card" href="#">
-      <div class="icon">👔</div>
+      <div class="icon ic"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><circle cx="12" cy="10" r="2.5"/><path d="M8.5 17c.7-1.6 2-2.4 3.5-2.4s2.8.8 3.5 2.4"/></svg></div>
       <div>
         <h2>Empréstimo CLT</h2>
         <p>Para quem trabalha de carteira assinada há pelo menos 3 meses. Parcelas descontadas direto na folha de pagamento.</p>
